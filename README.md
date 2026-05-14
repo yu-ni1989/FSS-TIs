@@ -13,7 +13,7 @@ Here is the code release link for our cross-domain few-shot segmentation method,
       url={https://arxiv.org/abs/2509.01299}, 
 }
 
-When the paper is officially published, the code will be released here immediately. 
+When the paper is officially published, the code will be released here. 
 
 Contact: nih2015@yeah.net; nih@nuist.edu.cn
 
