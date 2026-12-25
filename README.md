@@ -13,7 +13,7 @@ Here is the code release link for our cross-domain few-shot segmentation method,
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2509.01299}, 
 }
-
+```
 
 When the paper is officially published, the code will be released here. 
 
